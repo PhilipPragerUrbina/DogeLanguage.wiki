@@ -7,35 +7,35 @@ This will tell doge to search the project and binary directory for the doge libr
 
 ## Output
 ### print
-`print(thing);`
+`print("Much wow!");`
 Print any type such as strings(newlines are supported now), chars, floats, or ints
 ### string print
 You can also call this to print a string:
-`your_string.print();`
+`your_wow_string.print();`
 ## Input
 ### charsIn
 Will using std to get console input as chars.
-`chars in = charsIn()`
+`chars such_chars = charsIn()`
 Most likely should be used like this:
-`string in = string(charsIn())`
+`string much_string_wow = string(charsIn())`
 
 ### floatIn
 Will take console input and convert it to float.
-`float in = floatIn();`
+`float such_float = floatIn();`
 Is equivalent to:
 `toFloat(charsIn())'`
 
 ## Conversions
 ### toChars
-`chars c = toChars(foo)`
+`chars c = toChars(wow)`
 Works with ints and floats.
 
 ### toFloat
-`float f = toFloat(foo)`
+`float f = toFloat(shibe)`
 Works with ints and chars.
 
 ### toInt
-`int i = toInt(foo)`
+`int i = toInt(so_floating)`
 Works with floats.
 
 ## Types
@@ -48,8 +48,8 @@ Has a plus operator.
 `string added = foo_string + my_chars;`
 ## Utilities
 ### power
-`float f = power(foo,bar)`
+`float f = power(much,wow)`
 Wrapper around the c++ pow function.
 ### concat
-`chars combined = concat(foo,bar)`
+`chars combined = concat(such,add)`
 Uses c++ to add two of chars type.
