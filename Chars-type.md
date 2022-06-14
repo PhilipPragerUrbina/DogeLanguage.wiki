@@ -1,0 +1,1 @@
+The chars type is a bit confusing. It is an array of chars. It is equivalent to char* in c++. There is no standalone char type. 
