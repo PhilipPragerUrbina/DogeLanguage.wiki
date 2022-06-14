@@ -1,0 +1,55 @@
+Doge comes with a small WIP standard library which is usually located where the doge compiler binary is. Doge will automatically search this directory for libraries. More standard libraries such as threading will be added in the future. The standard library has binding to the c++ standard library under the hood for things like IO and also has functionality written in doge. 
+
+## Importing the standard library:
+`#import SL;`
+
+This will tell doge to search the project and binary directory for the doge library file(.dogel) named SL(short for standar library).
+
+## Output
+### print
+`print(thing);`
+Print any type such as strings(newlines are supported now), chars, floats, or ints
+### string print
+You can also call this to print a string:
+`your_string.print();`
+## Input
+### charsIn
+Will using std to get console input as chars.
+`chars in = charsIn()`
+Most likely should be used like this:
+`string in = string(charsIn())`
+
+### floatIn
+Will take console input and convert it to float.
+`float in = floatIn();`
+Is equivalent to:
+`toFloat(charsIn())'`
+
+## Conversions
+### toChars
+`chars c = toChars(foo)`
+Works with ints and floats.
+
+### toFloat
+`float f = toFloat(foo)`
+Works with ints and chars.
+
+### toInt
+`int i = toInt(foo)`
+Works with floats.
+
+## Types
+
+### string
+`string s = string(foo)`
+Can be constructed with a chars, int or float
+Has a plus operator.
+`string added = foo_string + bar_string;`
+`string added = foo_string + my_chars;`
+## Utilities
+### power
+`float f = power(foo,bar)`
+Wrapper around the c++ pow function.
+### concat
+`chars combined = concat(foo,bar)`
+Uses c++ to add two of chars type.
