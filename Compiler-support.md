@@ -8,6 +8,6 @@ Clang should work right out of the box with no problems. Uses clang++.
 ### GCC
 GCC may work on some platforms, but not always, since it does not always recognize the .o files. Uses g++.
 ### MSVC
-MSVC will work great as long as you specify the location of the vcvarsall.bat so that doge can use the same env variables as the visual studio development console(It also spits out the command if you want to run it in your VS dev command prompt yourself instead). The location can be set using the -m or --vcvarsall option when running doge. Make sure to set the directory of the file, not the file itself. The directory will probably need quotation marks around it if it has spaces.  Setting this does not mean doge will use msvc if other compilers are available. Uses cl to x64.
+MSVC will work great as long as you specify the location of the vcvarsall.bat so that doge can use the same env variables as the visual studio development console(It also spits out the command if you want to run it in your VS dev command prompt yourself instead). The location can be set using the -m or --vcvarsall option when running doge. Make sure to set the directory of the file, not the file itself. The directory will probably need quotation marks around it if it has spaces.  Setting this does not mean doge will use msvc if other compilers are available. Uses cl
 
 Example: `doge.exe -m "C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build"`
