@@ -43,6 +43,7 @@ Works with floats.
 ### string
 `string s = string(foo)`
 Can be constructed with a chars, int or float
+
 Has a plus operator.
 `string added = foo_string + bar_string;`
 `string added = foo_string + my_chars;`
