@@ -1,1 +1,1 @@
-Welcome to the DogeLanguage wiki!
+Welcome to the very WIP minimal DogeLanguage docs!!!
