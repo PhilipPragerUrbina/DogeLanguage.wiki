@@ -7,7 +7,7 @@ Doge deliberately keeps implicit conversions to a minimum. All other conversions
 
 
 ### Floats to Ints
-Doge does not support this implicitly because information is lost when converting a float to an int.
+Doge does not support this implicitly because information is lost when converting a float to an int during truncation.
 
 Example: `2.5 -> 2`
 
