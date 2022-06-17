@@ -7,3 +7,6 @@ For help using the command line: `doge --help`
 Libraries:
 * LLVM for compiler backend
 * [Popl](https://github.com/badaix/popl) for command line parsing
+
+References:
+* [Crafting Interpreters Book](http://craftinginterpreters.com/)
