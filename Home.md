@@ -6,4 +6,4 @@ For help using the command line: `doge --help`
 
 Libraries:
 * LLVM for compiler backend
-* Popl for command line parsing
+* [Popl](https://github.com/badaix/popl) for command line parsing
