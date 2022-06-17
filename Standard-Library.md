@@ -32,7 +32,7 @@ Works with ints and floats.
 
 ### toFloat
 `float f = toFloat(shibe)`
-Works with ints and chars.
+Works with chars.
 
 ### toInt
 `int i = toInt(so_floating)`
