@@ -43,5 +43,5 @@ Just call delete on a pointer.
 `delete doge_ptr`
 
 ## limitations
-Doge does not have destructors yet, that is next. Doge breaks the pointer to pointer exception when dealing with chars, this will be fixed once arrays are added. Doge still needs more warnings and error checks to be added to the pointers.
+Doge breaks the pointer to pointer exception when dealing with chars, this will be fixed once arrays are added. Doge still needs more warnings and error checks to be added to the pointers.
 
