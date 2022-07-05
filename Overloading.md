@@ -12,5 +12,6 @@ Create a member function with these names to overload operators. Unary operators
 * `greater = >`
 * `less = <`
 * `negative = -`(unary)
+* `brackets = []`
 
 
