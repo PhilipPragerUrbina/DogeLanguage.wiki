@@ -12,5 +12,7 @@ Local array are created using the `local_array` function. it is completely ident
 
 # accessing arrays
 Just like c or c++ you use brackets to access and modify arrays.
-# limitations
-Arrays currently do not call destructors of their elements.
+# Objects
+Arrays to not construct or destruct objects within! For this functionality, use standard library arrays.
+# Pointers
+Arrays can not contain Pointers. Use a wrapper class that contains the pointer instead.
