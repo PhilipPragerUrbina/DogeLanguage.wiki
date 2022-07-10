@@ -14,7 +14,7 @@ Local array are created using the `local_array` function. it is completely ident
 Just like c or c++ you use brackets to access and modify arrays.
 # Objects
 Arrays to not construct or destruct objects within! For this functionality, use standard library arrays.
-## Destruct Statement
-To call the destructor of a non-pointer. Create a reference to that local variable with `&` and then call `destruct` rather than `delete`. This is useful for destructing objects in arrays.
+## Destroy Statement
+To call the destructor of a non-pointer. Create a reference to that local variable with `&` and then call `destroy` rather than `delete`. This is useful for destructing objects in arrays.
 # Pointers
 Arrays can not contain Pointers. Use a wrapper class that contains the pointer instead.
