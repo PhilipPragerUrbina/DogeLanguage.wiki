@@ -6,7 +6,9 @@ The built in array creation function takes in 2 parameters. The first parameter 
 
 ## heap arrays
 Heap array are made using the `array` function. To create an array of ints with a size of 20 you do: `int_ptr myIntArray = array(1,20);`.
-These arrays should be deleted with the normal pointer `delete` statement.
+These arrays should be deleted with the `destruct` statement.
+### Destruct statement
+The destruct statement is identical to the delete statement, except that it does not call destructors. this should be used for arrays, unless you want the destructor to be call on only the first element, which may contain GARBAGE.
 ## local arrays
 Local array are created using the `local_array` function. it is completely identical to heap arrays, except it is deleted when out of scope. This is different from other languages, since the array is still dynamic.
 
