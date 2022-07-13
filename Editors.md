@@ -9,7 +9,7 @@ If you want better autocomplete for doge, your best bet is copilot. It works in 
 
 Example:
 
-Context: `int_ptr my_array = array int 21;`
+Context(Was somewhere in the file): `int_ptr my_array = array int 21;`
 
 Prompt: `//Create a pointer to an float array size 200 named joe`
 
