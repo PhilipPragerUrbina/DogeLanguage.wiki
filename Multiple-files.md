@@ -8,7 +8,7 @@ Includes can be put anywhere in a file, but it is not recommended to put inside 
 Import a library like this:
 `#import FooBar;`
 
-This will search the project and doge directories for a file named FooBar.dogel and include it.
+This will search the project directory and the doge `libraries` directory for a file named FooBar.dogel and include it.
 
 ## Link
 Link and external file like this:
