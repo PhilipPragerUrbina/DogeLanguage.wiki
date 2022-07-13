@@ -2,10 +2,10 @@ much index. Such array. very dynamic.
 
 # Creating arrays
 Arrays are stored as pointers.
-The built in array creation function takes in 2 parameters. The first parameter is anything. The type from that parameter will be used as the type forthe array. The second parameter is the size, this must be an int, and is completely dynamic(does not have to be constant). All of the array will be uninitialized garbage.
+The built in array creation expression takes in 2 parameters. The first parameter is the type.  The second parameter is the size, this must be an int, and is completely dynamic(does not have to be constant). All of the array will be uninitialized garbage.
 
 ## heap arrays
-Heap array are made using the `array` function. To create an array of ints with a size of 20 you do: `int_ptr myIntArray = array(1,20);`.
+Heap array are made using the `array` expression. To create an array of ints with a size of 20 you do: `int_ptr myIntArray = array int 20;`.
 These arrays should be deleted with the `destruct` statement.
 ### Destruct statement
 The destruct statement is identical to the delete statement, except that it does not call destructors. this should be used for arrays, unless you want the destructor to be call on only the first element, which may contain GARBAGE.
