@@ -5,7 +5,7 @@ Doge is a console application.
 For help using the command line: `doge --help`
 
 Libraries:
-* LLVM for compiler backend
+* [LLVM](https://github.com/llvm/llvm-project) for compiler backend(version 15.0.0)(Github release 14.0.5)
 * [Popl](https://github.com/badaix/popl) for command line parsing
 
 References:
