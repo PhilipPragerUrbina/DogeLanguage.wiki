@@ -18,7 +18,7 @@ Link supports cpp files which are then compiled by clang, gcc, or msvc. It also 
 ## Binding
 Example using a c++ function in doge:
 
-c++: `extern "C" DLLEXPORT int toInt_float(float a) {
+c++: `extern "C"  int toInt_float(float a) {
     return (int)a;
 }`
 
