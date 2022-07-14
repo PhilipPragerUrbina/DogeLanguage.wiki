@@ -16,7 +16,7 @@ The dogel file for a library can be in the immediate project directory. Any othe
 ## Creating a global library
 To create a library that can be imported from anywhere(like the standard libraries), create a folder with the library name in the `libraries` directory by the doge compiler executable. In the folder you can then put the dogel file with the same name, along with any additional links or includes.
 
-## Link
+# Link
 Link and external file like this:
 `#link "foobar.o";` or `#link "foobar.cpp";` or `#link "my_dir/foobar.cpp";`
 
