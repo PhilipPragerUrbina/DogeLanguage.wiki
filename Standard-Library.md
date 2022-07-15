@@ -1,3 +1,7 @@
+
+![mintydoge-minty](https://user-images.githubusercontent.com/72355251/179321802-b691e05b-8d93-4086-8273-064ad7d351b0.gif)
+
+
 Doge comes with a small WIP standard library which is usually located where the doge compiler binary is. Doge will automatically search this directory for libraries. More standard libraries such as threading will be added in the future. The standard library has binding to the c++ standard library under the hood for things like IO and also has functionality written in doge. 
 
 ## Importing the standard library:
