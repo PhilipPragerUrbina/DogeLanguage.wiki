@@ -1,3 +1,7 @@
+
+![shibainu-typing](https://user-images.githubusercontent.com/72355251/179321613-6883637d-12b3-4b5b-a0ef-8a02d9246c2d.gif)
+
+
 # Intellij
 You can set up custom file type for Intellij IDE's like Clion or Idea. [Here's](https://www.jetbrains.com/help/clion/creating-and-registering-file-types.html#create-new-file-type) how to do it. This can be used to create basic syntax highlighting and autocomplete for doge. You can also specify custom file and live templates in these IDE's which can then also be assigned to doge.
 
