@@ -1,6 +1,6 @@
 Welcome to the Doge Language docs!!!
 
-Doge is a console application.
+The Doge Compiler is a console application.
 
 For help using the command line: `doge --help`
 
