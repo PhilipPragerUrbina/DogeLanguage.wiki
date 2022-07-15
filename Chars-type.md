@@ -1,1 +1,1 @@
-The chars type is a bit confusing. It is an array of chars. It is equivalent to char* in c++. There is no standalone char type. Such chars! Much confuse.
+The chars type is a bit confusing. It is an array of chars. It is equivalent to const char* in c++. There is no standalone char type. It is really designed as a representation of constant strings. It is best to put chars in a wrapper class such as SL strings. Especially if you want a pointer to a string since you can not have a pointer to a pointer. Much confuse.
