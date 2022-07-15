@@ -1,4 +1,8 @@
 So reference. Much point. Such delete.
+
+![57m1lc](https://user-images.githubusercontent.com/72355251/179321849-3090a94d-d20b-4916-8e3c-404a008698a2.png)
+
+
 ## Referencing
 Putting `&` in front of an existing variable that **is not** a pointer will create a reference to that variable.
 This basically returns a pointer to that variable.
