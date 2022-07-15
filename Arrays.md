@@ -1,4 +1,7 @@
-much index. Such array. very dynamic.
+ much index. Such array. very dynamic.
+
+![210607-doge-meme-2x1-se-431p_8e4569eb64c3005de8936d44b30620cc](https://user-images.githubusercontent.com/72355251/179320904-8b1c2e90-9181-414c-86bf-19ed76176382.jpg)
+
 
 # Creating arrays
 Arrays are stored as pointers.
