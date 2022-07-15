@@ -1,3 +1,7 @@
+
+![hero-image fill size_1248x702 v1611609899](https://user-images.githubusercontent.com/72355251/179321478-4c1dc02f-b8ba-45e0-bef7-f12d29221024.png)
+
+
 Doge requires a c++ compiler to assemble, bind, and link it's object files. You can do this manually using the filenames outputted by the doge linking process if you want to use your own compiler. This process only happens if you output to exe. 
 
 Doge will automatically try and use clang, gcc, or msvc. It will try them in that order, you can not select which one it uses, it will use one that works.
