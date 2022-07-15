@@ -1,4 +1,4 @@
-Welcome to the very WIP minimal DogeLanguage docs!!!
+Welcome to the Doge Language docs!!!
 
 Doge is a console application.
 
