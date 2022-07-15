@@ -1,3 +1,7 @@
+
+![dog-work](https://user-images.githubusercontent.com/72355251/179321653-6d597f8f-54d0-4b3a-9fb0-abbb2ec7120e.gif)
+
+
 Syntax is very similar to c++.
 
 Check out the doge project directory for examples(many files in the scripts folder are old and probably don't work).
