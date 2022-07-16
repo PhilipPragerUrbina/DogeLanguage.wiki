@@ -19,7 +19,9 @@ Local array are created using the `local_array` function. it is completely ident
 # accessing arrays
 Just like c or c++ you use brackets to access and modify arrays.
 # Objects
-Arrays to not construct or destruct objects within! For this functionality, use standard library arrays.
-
+Arrays to not construct or destruct objects within!
 # Pointers
 Arrays can not contain Pointers. Use a wrapper class that contains the pointer instead.
+
+# SL Array
+Use this wrapper to store things like length.
