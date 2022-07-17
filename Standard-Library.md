@@ -106,3 +106,10 @@ Copies something into entire array.
 ## Lifetime
 Array does not construct or destruct anything. It is best to avoid using classes that require complex destruction clean up in arrays.
 
+# Sys
+`#import Sys;`
+
+This allows you to call system console commands within doge. Is a binding to c++ `system` function.
+`int status = console("my system command");`
+`int status = console(string("echo ")+ message);`
+
