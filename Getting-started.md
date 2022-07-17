@@ -15,3 +15,5 @@ With the example file it should print some hello world strings after compilation
 Remember to define [visual studio bat file](https://github.com/PhilipPragerUrbina/DogeLanguage/wiki/Compiler-support) info for msvc!!!!!!!
 
 Example: `doge.exe -m "C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Auxiliary\Build"`
+
+Do not put spaces in filenames.
