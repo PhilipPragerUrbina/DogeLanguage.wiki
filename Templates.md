@@ -15,7 +15,7 @@ For things like constructors, you can just use the template name, it will be rep
 You can not use a template function without a use statement.
 
 # Using Templates
-To use a template you make a use statement. A use statement declares the template function with the templated type under a new name.
+To use a template you make a use statement. A use statement declares the template function with the templated type under a new name. A bit like Zig.
 
 `use template_name as new_name using type_name;`;
 
