@@ -19,7 +19,7 @@ Local array are created using the `local_array` function. it is completely ident
 # accessing arrays
 Just like c or c++ you use brackets to access and modify arrays.
 # Objects
-Arrays to not construct or destruct objects within!
+Arrays to not construct or destruct objects within! It is recommended not to use classes that require destructors or copy constructors. if you must, you should create a separate one and call it yourself. Examples: `arr[2] = my_object.copy()` or `arr[2].arrayDestruct(); destroy arr;`
 # Pointers
 Arrays can not contain Pointers. Use a wrapper class that contains the pointer instead.
 
