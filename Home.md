@@ -9,7 +9,7 @@ Libraries:
 * [Popl](https://github.com/badaix/popl) for command line parsing
 
 References:
-* [Crafting Interpreters Book](http://craftinginterpreters.com/
+* [Crafting Interpreters Book](http://craftinginterpreters.com/)
 
 
 
