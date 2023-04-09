@@ -34,7 +34,7 @@ When you put `&` in front of a variable(just like referencing) but it **is** a p
 Doge creates variables on the heap by copying an existing stack variable or object.
 Example creating a dynamic float:` float stack_float = 14;`
 
-float_ptr heap_float = new stack-float;`
+`float_ptr heap_float = new stack-float;`
 Heap float also has the value of the stack float.
 
 Example creating an object:
